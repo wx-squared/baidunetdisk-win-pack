@@ -51,7 +51,7 @@
 
 ## 下载与文件
 
-- 推荐从本仓库 **Releases** 下载 `百度网盘客户端提速工具_v1.2.4.zip`，解压即用；也可以直接 clone/下载以下文件：
+- 推荐从本仓库 [Releases v1.2.4-win-pack](https://github.com/wx-squared/baidunetdisk-win-pack/releases/tag/v1.2.4-win-pack) 下载 `baidunetdisk-win-pack-v1.2.4.zip`，解压即用；也可以直接 clone/下载以下文件：
 
 | 文件 | 说明 |
 | --- | --- |
