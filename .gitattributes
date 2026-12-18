@@ -1,0 +1,5 @@
+* text=auto
+*.cmd -text
+*.bat -text
+*.exe binary
+*.zip binary
